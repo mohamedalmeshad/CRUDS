@@ -1,0 +1,12 @@
+.padding-section{
+    padding-block: 70px;
+}
+.form-floating>.form-control:not(:placeholder-shown)~label.vip{
+   transform: scale(.85) translateY(-.95rem) translateX(.15rem);
+}
+#rowData > div{
+    transition: transform .4s;
+}
+#rowData > div:hover{
+    transform: scale(1.02);
+}
